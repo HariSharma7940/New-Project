@@ -1,9 +1,12 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   return (
     <header className="flex items-center justify-between bg-white px-6 py-4">
-      <div className="bg-red-200 px-4 py-3 text-sm">Logo Here</div>
+      <Link href="/">
+        <Image src="/logo.svg" alt="Echonet Food Delivery" width={180} height={48} priority />
+      </Link>
 
       <nav className="flex gap-6 text-sm">
         <Link href="/">Home</Link>
